@@ -19,6 +19,7 @@
     z-index: -1; 
 }
 
+
 .overlay { 
     position: absolute; 
     width: 100%; 
@@ -167,6 +168,8 @@
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); } 
 }
+
+/*about us*/
 .about-section { 
     background-color: #161569; /* Deep blue background */
     color: white;             /* Makes the text white for better contrast */
@@ -328,7 +331,7 @@ background: white;
 }
 
 .project-card {
-    background: white;
+    background: #ffffff;
     padding: 25px;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Very light shadow */
@@ -406,28 +409,577 @@ font-weight: 500;
     max-height: 90%;
     object-fit: contain;
 }
-.process-section { padding: 60px 50px; text-align: center; }
 
-.process-row { 
-    display: flex; 
-    justify-content: space-between; 
-    gap: 20px; 
-    margin: 40px 0; 
+/*page8*/
+.process-section { padding: 60px 50px; text-align: center; }
+.section-title { margin-bottom: 40px; font-size: 2rem; }
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
 }
 
-.step-card { 
-    width: 22%; 
-    padding: 30px; 
+.card {
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 40px;
+    margin-bottom: 15px;
+}
+
+.step-num {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card h3 { margin: 0 0 10px 0; font-size: 1.1rem; }
+.card p { font-size: 0.9rem; color: #333; line-height: 1.5; }
+
+/* Placeholder for the timeline connector */
+.timeline-container {
+    height: 80px;
+    border: 2px solid #e0e0e0;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+
+/*page9*/
+.engagement-section {
+    background-color: #004a7c; /* Sapphire dark blue */
+    padding: 60px 40px;
+    color: white;
+    text-align: center;
+}
+
+.subtitle { max-width: 800px; margin: 20px auto 40px; line-height: 1.6; }
+
+.engagement-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.model-card {
+    background: white;
+    color: #333;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.model-card img { width: 50px; margin-bottom: 15px; }
+.model-card h3 { margin: 0 0 15px; }
+.model-card p { font-size: 0.9rem; line-height: 1.5; }
+
+.cta-button {
+    background: white;
+    color: #004a7c;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*page10*/
+.tech-section { padding: 60px 50px; text-align: center; }
+.tech-tabs { display: flex; justify-content: center; gap: 10px; margin: 30px 0; flex-wrap: wrap; }
+.tab-btn { padding: 12px 25px; border: none; background: #c5d3de; cursor: pointer; border-radius: 5px; font-weight: bold; }
+.tab-btn.active { background: #004a7c; color: white; }
+
+.tech-content { 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 40px; 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    text-align: left;
+}
+
+.tech-info { flex: 1; }
+.logo-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.logo-card { 
+    background: white; 
+    padding: 20px; 
     border-radius: 10px; 
-    text-align: left; 
-    position: relative;
+    text-align: center; 
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
 }
 
-/* Assign unique colors to cards */
-.step-card:nth-child(1) { background: #e8e4ff; } /* Light purple */
-.step-card:nth-child(2) { background: #e0f7fa; } /* Light cyan */
-.step-card:nth-child(3) { background: #ffe0b2; } /* Light orange */
-.step-card:nth-child(4) { background: #fff9c4; } /* Light yellow */
+/*page11*/
 
-.step-card span { font-size: 2rem; font-weight: bold; position: absolute; top: 20px; right: 20px; }
+.premium-services {
+    background-color: #004a7c; /* Dark Blue */
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: 20px auto 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns */
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: white;
+    color: #333;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.service-card img {
+    width: 30px;
+    height: 30px;
+}
+
+
+/*page12*/
+.success-matrix {
+    background-color: #f4f9fd; /* Very light blue/grey */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: 20px auto 40px;
+}
+
+.matrix-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 columns */
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.matrix-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.matrix-card img {
+    width: 40px;
+    height: 40px;
+}
+
+/*page13*/
+/* Section and Container Styling */
+.slider-section {
+  text-align: center;
+  padding: 40px;
+  background-color: #004a70; /* Deep blue background */
+  color: white;
+  font-family: sans-serif;
+}
+
+.slider-wrapper {
+  width: 90%;
+  margin: 20px auto;
+  overflow: hidden; /* This hides the cards that are off-screen */
+  position: relative;
+}
+
+.slider-container {
+display: flex;
+  gap: 20px;
+  scroll-behavior: smooth;
+  transition: transform 0.5s ease;
+  width: max-content; 
+  /* ADD THIS LINE BELOW */
+  will-change: transform;
+}
+
+/* Video Card Styling with Glassmorphism */
+.video-card {
+flex: 0 0 350px; /* Fixed width prevents cards from squishing */
+  height: 250px;   /* Added fixed height to make them bigger */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  color: white;
+}
+
+.video-card:hover {
+  transform: scale(1.05); /* Professional zoom effect on hover */
+}
+
+.video-card img {
+  width: 100%; 
+  /* Increase this value to make the image/card taller */
+  height: 200px; 
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+/* Control Buttons Styling */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background: #ffffff;
+  color: #004a70;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #e0e0e0;
+}
+
+/* View Insightful Videos Button */
+.view-all {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: white;
+  color: #004a70;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/*page14*/
+.podcast-section { padding: 60px 10%; text-align: center; }
+
+.podcast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.podcast-card { 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+  /* Makes the shadow transition smooth on hover */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+    text-align: left;
+  transition: transform 0.3s;
+  /* Increase this value to make the whole card taller */
+  height: 500px; 
+  display: flex;
+  flex-direction: column;
+  .podcast-card {
+  /* ... previous styles ... */
+  padding: 20px; /* Gives the text more breathing room inside the larger card */
+}
+ }
+.podcast-card:hover { transform: translateY(-10px); }
+
+.img-container {
+    width: 100%;
+  display: block;
+  /* Increase this value to make the image taller */
+  height: 300px; 
+  object-fit: cover;
+ }
+.img-container img { width: 100%; display: block; }
+
+/* The Play Button Overlay */
+.play-btn {
+  display: none !important; /* This hides it completely */
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px; height: 50px;
+  cursor: pointer;
+}c
+
+.explore-link { color: #004a70; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 10px; }
+.view-all-btn { margin-top: 40px; padding: 12px 30px; background: #004a70; color: white; border-radius: 5px; }
+
+/*page15*/
+.download-section {
+  background-color: #f0f8ff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.download-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+/* Updated inputs to have a fixed width */
+.download-form input, 
+.phone-input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  width: 250px; /* Adjust this value to make them longer */
+  box-sizing: border-box; /* Ensures padding doesn't break the width */
+}
+
+.phone-input { 
+  display: flex; 
+  align-items: center; 
+  gap: 5px; 
+}
+
+.phone-input input {
+  border: none; /* Removes the double border inside the phone box */
+  width: 100%;
+  padding: 0;
+}
+
+.captcha-box {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+}
+
+.download-btn {
+  padding: 12px 40px;
+  background-color: #004a70;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/*page16*/
+.blog-section { padding: 60px 10%; text-align: center; }
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.blog-card {
+background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.3s ease;
+  /* Option: Set a minimum height for the entire card */
+  min-height: 450px; 
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover { transform: translateY(-10px); }
+
+.blog-img img {
+    width: 100%; 
+  /* Increase this value to make the top image area taller */
+  height: 250px; 
+  object-fit: cover;
+}
+
+.blog-content { padding: 30px; 
+    display: flex;
+  flex-direction: column;
+flex-grow: 1;}
+
+.date { font-size: 0.9rem; color: #888; display: block; margin-bottom: 10px; }
+
+.details-link { 
+  color: #007bff; /* Use your brand blue */
+  font-weight: bold; 
+  text-decoration: none; 
+  display: inline-block; 
+  margin-top: auto; 
+}
+
+/*page17*/
+.testimonial-section {
+  background-color: #004a70; /* Deep blue background */
+  padding: 60px 0;
+  text-align: center;
+  color: white;
+}
+
+.testimonial-wrapper {
+  width: 90%;
+  margin: 30px auto;
+  overflow: hidden; /* This hides the cards that slide off-screen */
+}
+
+.testimonial-container {
+  display: flex;
+  gap: 20px;
+  scroll-behavior: smooth;
+  width: max-content;
+}
+
+/* Individual card styling */
+.testimonial-card {
+  flex: 0 0 400px; /* Fixed width for uniformity */
+  background: white;
+  color: #333;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-header { margin-bottom: 20px; }
+.clutch-logo { width: 80px; }
+
+.rating-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.rating-box h3 { margin: 0; font-size: 1.5rem; }
+.stars { color: #ffc107; }
+
+.metrics p { 
+  margin: 5px 0; 
+  display: flex; 
+  justify-content: space-between; 
+  font-size: 0.9rem;
+}
+
+.user-info { 
+  display: flex; 
+  align-items: center; 
+  gap: 15px; 
+  margin-top: 20px; 
+}
+
+.user-info img { width: 40px; height: 40px; border-radius: 50%; }
+
+
+/*page18*/
+.featured-section {
+  padding: 60px 10%;
+  text-align: center;
+  background: white;
+}
+
+.logo-grid {
+display: grid;
+  /* '4' means exactly 4 logos per row */
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 30px; /* Increased gap for a cleaner look */
+  margin-top: 40px;
+}
+
+.logo-item {
+background: #f9f9f9;
+  padding: 40px; /* Increased padding makes the box feel "bigger" */
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-item:hover {
+  transform: scale(1.05); /* Subtle zoom effect on hover */
+height: 80px; 
+  transition: 0.3s;
+}
+
+.logo-item:hover img {
+  filter: grayscale(0%); /* Brings color back on hover */
+  opacity: 1;
+}
+
+/*page19*/
+/* Unique class for your "Digital Project" CTA */
+.cta-project {
+  background-color: #004a70;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center;
+}
+
+.cta-project h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  max-width: 800px; 
+}
+
+.cta-project p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Ensure the button class is specific too if needed */
+.cta-project-btn {
+  display: inline-block; 
+  padding: 15px 30px;
+  background-color: white;
+  color: #004a70;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.cta-project-btn:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

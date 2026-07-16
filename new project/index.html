@@ -243,26 +243,548 @@
         <div class="award-card"><img src="images/goodfirms.png" alt="GoodFirms"></div>
     </div>
 </section>
+
+
 <section class="process-section">
-    <h2>Process We Follow</h2>
+    <h2 class="section-title">Process We Follow</h2>
     
-    <!-- Top Row (1-4) -->
-    <div class="process-row">
-        <div class="step-card">
-            <img src="icon1.png" alt="Icon"> <span>01</span>
-            <h3>Requirement Gathering</h3>
-            <p>Focus would be on documentation first for clarity...</p>
-        </div>
-        <!-- Repeat for steps 02, 03, 04 -->
+    <div class="process-grid">
+        <!-- Top Row (1-4) -->
+        <div class="card" style="background-color: #e8e4ff;"><img src="images/icon1.png" alt="icon"><span class="step-num">01</span><h3>Requirement Gathering</h3><p>Focus would be on documentation first for clarity and better understanding from both sides and come to the same page.</p></div>
+        <div class="card" style="background-color: #e1f5e8;"><img src="images/icon2.png" alt="icon"><span class="step-num">02</span><h3>Designs, Wireframes, & Mockups</h3><p>We help our clients to create an interactive and wonder to watch UI designs that describes user-friendly flow of web/app/platform.</p></div>
+        <div class="card" style="background-color: #fcece3;"><img src="images/icon3.png" alt="icon"><span class="step-num">03</span><h3>Prototype Demo</h3><p>After finalizing and designs approval, we freeze the scope and help our client with demo or prototype to have a look and feel of the app/web/platform.</p></div>
+        <div class="card" style="background-color: #fff8d6;"><img src="images/icon4.png" alt="icon"><span class="step-num">04</span><h3>Changes And Confirmation</h3><p>Clients can feel free to add and mention the required changes as per expectations they need in the existing platform. We'll proceed with client's confirmation on the same.</p></div>
     </div>
 
-    <!-- Timeline Connector -->
-    <div class="timeline-line"></div>
+    <!-- Central Timeline Placeholder -->
+    <div class="timeline-container"></div>
 
-    <!-- Bottom Row (8-5) -->
-    <div class="process-row">
-        <!-- Repeat for steps 08, 07, 06, 05 -->
+    <div class="process-grid">
+        <!-- Bottom Row (8-5) -->
+        <div class="card" style="background-color: #f7f9d4;"><img src="images/icon8.png" alt="icon"><span class="step-num">08</span><h3>SEO</h3><p>We are open to help our clients for promoting their businesses/products with providing complimentary SEO services, providing them a help hand to market their product/business.</p></div>
+        <div class="card" style="background-color: #f3e5f5;"><img src="images/icon7.png" alt="icon"><span class="step-num">07</span><h3>Support And Maintenance</h3><p>We provide free service and support as per decided terms in our agreement. We also provide packages further monthly or yearly based on your requirement</p></div>
+        <div class="card" style="background-color: #e1f5fe;"><img src="images/icon6.png" alt="icon"><span class="step-num">06</span><h3>Deployment</h3><p>We are open to help our clients with final testing, UAT, training, and final deployment of the source code, and launching in client's platform.</p></div>
+        <div class="card" style="background-color: #fce4ec;"><img src="images/icon5.png" alt="icon"><span class="step-num">05</span><h3>Development</h3><p>With client approval, we start the development with the technologies best suited for you, and deliver you results in the timeframe as committed by our technical team.</p></div>
     </div>
 </section>
+
+
+<section class="engagement-section">
+    <div class="content-wrapper">
+        <h2>Our Engagement Models</h2>
+        <p class="subtitle">At Sapphire, we provide full-cycle custom software development services to meet your financial requirements. Our software development team leverages their expertise in delivering process-oriented and high-performance software products for Cloud, Mobile, and Web.</p>
+        
+        <div class="engagement-grid">
+            <!-- Card 1 -->
+            <div class="model-card">
+                <img src="images/price-icon.png" alt="Fixed Price">
+                <h3>Fixed Price</h3>
+                <p>This model is for projects with well-defined scope and requirements. When Clients know what they want and have fixed requirements, it works the best for small businesses and medium projects with limited or fixed budgets.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="model-card">
+                <img src="images/hiring-icon.png" alt="Dedicated Hiring">
+                <h3>Dedicated Hiring</h3>
+                <p>For projects when clients want to have a full-time, dedicated team working on their projects. Works best for projects which require fast scaling or require expert developers to work on a long-term basis.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="model-card">
+                <img src="images/time-icon.png" alt="Time Material">
+                <h3>Time Material</h3>
+                <p>For projects where requirements are dynamic and constantly changing, and scope is not clearly defined. Works the best for When clients need short-term consulting or want to build a proof of concepts.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="model-card">
+                <img src="images/bucket-icon.png" alt="Buckets Approach">
+                <h3>Buckets Approach</h3>
+                <p>A lot of businesses typically select our bucket approach which allow them for payment convenience once the project is finished and things are in place.</p>
+            </div>
+        </div>
+
+        <button class="cta-button">Get In Touch</button>
+    </div>
+</section>
+
+<section class="tech-section">
+    <h2>Technologies We Work With</h2>
+    <p>We work on a wide range of tools and technologies to cater to client business requirements.</p>
+
+    <!-- Tab Buttons -->
+    <div class="tech-tabs">
+        <button class="tab-btn active" onclick="showTech('cloud')">Cloud & Devops</button>
+        <button class="tab-btn" onclick="showTech('frontend')">Frontend</button>
+        <button class="tab-btn" onclick="showTech('backend')">Backend</button>
+        <button class="tab-btn" onclick="showTech('mobile')">Mobile</button>
+        <button class="tab-btn" onclick="showTech('microsoft')">Microsoft</button>
+        <button class="tab-btn" onclick="showTech('database')">Database</button>
+        <button class="tab-btn" onclick="showTech('testing')">Testing</button>
+    </div>
+
+    <!-- Dynamic Content -->
+    <div id="tech-content" class="tech-content">
+        <!-- JS will inject content here -->
+    </div>
+    <script src="script.js"></script>
+</section>
+
+<section class="premium-services">
+    <div class="container">
+        <h2>Our Premium Services</h2>
+        <p class="subtitle">As a certified IT company, Sapphire helps organizations thrive digitally by offering innovative solutions using cutting-edge tools and frameworks. Contact us to learn more!</p>
+        
+        <div class="services-grid">
+            <!-- Service Cards -->
+            <div class="service-card"><img src="mobile.png" alt="Mobile"><span>Mobile App Development</span></div>
+            <div class="service-card"><img src="software.png" alt="Software"><span>Software Development</span></div>
+            <div class="service-card"><img src="web.png" alt="Web"><span>Web Development</span></div>
+            <div class="service-card"><img src="dotnet.png" alt=".NET"><span>.NET Development</span></div>
+            <div class="service-card"><img src="flutter.png" alt="Flutter"><span>Flutter App Development</span></div>
+            
+            <div class="service-card"><img src="php.png" alt="PHP"><span>PHP Development</span></div>
+            <div class="service-card"><img src="hire.png" alt="Hire"><span>Hire Dedicated Developers</span></div>
+            <div class="service-card"><img src="mern.png" alt="Mern"><span>Mern Stack Development</span></div>
+            <div class="service-card"><img src="fullstack.png" alt="FullStack"><span>Full Stack Development</span></div>
+            <div class="service-card"><img src="laravel.png" alt="Laravel"><span>Laravel Development</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="success-matrix">
+    <div class="container">
+        <h2>Success Matrix</h2>
+        <p class="subtitle">We offer comprehensive services to develop digital solutions & manage complete product lifecycle. We’ve robust work history with diverse business services.</p>
+        
+        <div class="matrix-grid">
+            <!-- Row 1 -->
+            <div class="matrix-card"><img src="seo.png" alt="SEO"><span>SEO and Digital Marketing</span></div>
+            <div class="matrix-card"><img src="support.png" alt="Support"><span>4 months + Free Post Launch Support</span></div>
+            <div class="matrix-card"><img src="nda.png" alt="NDA"><span>Non-Disclosure</span></div>
+            <div class="matrix-card"><img src="value.png" alt="Value"><span>100% value for the money</span></div>
+            <div class="matrix-card"><img src="coding.png" alt="Coding"><span>Professional coding and version controls</span></div>
+            <div class="matrix-card"><img src="payment.png" alt="Payment"><span>Flexible payment plans</span></div>
+            
+            <!-- Row 2 -->
+            <div class="matrix-card"><img src="tracking.png" alt="Tracking"><span>Real-time project tracking tools</span></div>
+            <div class="matrix-card"><img src="amc.png" alt="AMC"><span>Custom Tailored support | AMC Plans</span></div>
+            <div class="matrix-card"><img src="quality.png" alt="Quality"><span>Quality Assurance and Unit Test Cases</span></div>
+            <div class="matrix-card"><img src="penalty.png" alt="Penalty"><span>Penalty enforcement in case of Delivery Delay</span></div>
+            <div class="matrix-card"><img src="analysis.png" alt="Analysis"><span>In-dept analysis of revenue business Models</span></div>
+            <div class="matrix-card"><img src="mindmaps.png" alt="MindMaps"><span>Mind Maps and video demos</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="slider-section">
+  <h2>Unveiling Our Innovative Solution</h2>
+  <p>From cutting-edge technology to revolutionary concepts...</p>
+
+  <div class="slider-wrapper">
+    <div class="slider-container" id="slider">
+      <!-- Video Cards -->
+      <a href="link1.html" class="video-card">
+        <img src="thumb1.jpg" alt="Video 1">
+        <div class="card-content"><h3>Video Title 1</h3></div>
+      </a>
+      <a href="link2.html" class="video-card">
+        <img src="thumb2.jpg" alt="Video 2">
+        <div class="card-content"><h3>Video Title 2</h3></div>
+      </a>
+      <a href="link3.html" class="video-card">
+        <img src="thumb3.jpg" alt="Video 3">
+        <div class="card-content"><h3>Video Title 3</h3></div>
+      </a>
+      <a href="link4.html" class="video-card">
+        <img src="thumb4.jpg" alt="Video 4">
+        <div class="card-content"><h3>Video Title 4</h3></div>
+      </a>
+      <a href="link5.html" class="video-card">
+        <img src="thumb5.jpg" alt="Video 5">
+        <div class="card-content"><h3>Video Title 5</h3></div>
+      </a>
+        <a href="link1.html" class="video-card">
+        <img src="thumb1.jpg" alt="Video 1">
+        <div class="card-content"><h3>Video Title 1</h3></div>
+      </a>
+      <a href="link2.html" class="video-card">
+        <img src="thumb2.jpg" alt="Video 2">
+        <div class="card-content"><h3>Video Title 2</h3></div>
+      </a>
+      <a href="link3.html" class="video-card">
+        <img src="thumb3.jpg" alt="Video 3">
+        <div class="card-content"><h3>Video Title 3</h3></div>
+      </a>
+      <a href="link4.html" class="video-card">
+        <img src="thumb4.jpg" alt="Video 4">
+        <div class="card-content"><h3>Video Title 4</h3></div>
+      </a>
+      <a href="link5.html" class="video-card">
+        <img src="thumb5.jpg" alt="Video 5">
+        <div class="card-content"><h3>Video Title 5</h3></div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+<button id="prevBtn" type="button">&larr;</button>
+    <button id="nextBtn" type="button">&rarr;</button>
+  </div>
+  <button class="view-all">View Insightful Videos</button>
+</section>
+
+
+<section class="podcast-section">
+  <h2>Our Recent Podcasts</h2>
+  <p class="section-desc">Listen to our series of podcasts that expose you to a broad array of concepts.</p>
+
+  <div class="podcast-grid">
+    <!-- Card 1 -->
+    <article class="podcast-card">
+      <div class="img-container">
+        <img src="podcast1.jpg" alt="Podcast 1">
+        <button class="play-btn">▶</button>
+      </div>
+      <h3>Mobile App Testing and Quality Assurance...</h3>
+      <p>In today’s fast-paced digital world, mobile applications have become...</p>
+      <a href="#" class="explore-link">Explore →</a>
+    </article>
+    
+    <!-- Repeat for Card 2 and 3 -->
+     <article class="podcast-card">
+      <div class="img-container">
+        <img src="podcast1.jpg" alt="Podcast 1">
+        <button class="play-btn">▶</button>
+      </div>
+      <h3>Mobile App Testing and Quality Assurance...</h3>
+      <p>In today’s fast-paced digital world, mobile applications have become...</p>
+      <a href="#" class="explore-link">Explore →</a>
+    </article>
+
+    <article class="podcast-card">
+      <div class="img-container">
+        <img src="podcast1.jpg" alt="Podcast 1">
+        <button class="play-btn">▶</button>
+      </div>
+      <h3>Mobile App Testing and Quality Assurance...</h3>
+      <p>In today’s fast-paced digital world, mobile applications have become...</p>
+      <a href="#" class="explore-link">Explore →</a>
+    </article>
+
+  </div>
+
+  <button class="view-all-btn">View All</button>
+</section>
+
+
+<section class="download-section">
+  <h2>Download Our Brochure To Take A Glimpse Of Our Offerings</h2>
+  
+  <form class="download-form">
+    <input type="text" placeholder="Your name *" required>
+    <input type="email" placeholder="Your Email ID *" required>
+    
+    <div class="phone-input">
+      <span class="country-code">+91</span>
+      <input type="tel" placeholder="Mobile Number *" required>
+    </div>
+
+    <!-- Captcha placeholder -->
+    <div class="captcha-box">
+      <span>✔ Success!</span>
+      <img src="cloudflare-logo.png" alt="Cloudflare">
+    </div>
+  </form>
+
+  <button class="download-btn">Download</button>
+</section>
+
+
+<section class="blog-section">
+  <h2>Our Recent Blogs</h2>
+  <p class="section-desc">Having exclusive experience to work with startups to corporate, we have in-depth insights about the versatile needs of diversified industry domains.</p>
+
+  <div class="blog-grid">
+    <!-- Blog Card 1 -->
+    <article class="blog-card">
+      <div class="blog-img">
+        <img src="blog-thumb1.jpg" alt="AI in Mobile App Development">
+      </div>
+      <div class="blog-content">
+        <span class="date">March 6, 2026</span>
+        <h3>AI in Mobile App Development: Tools That Save Time and Money</h3>
+        <p>AI is converting the way businesses accelerate and launch apps. By using AI Tools for mobile app development...</p>
+        <a href="#" class="details-link">Get more details →</a>
+      </div>
+    </article>
+    
+    <article class="blog-card">
+      <div class="blog-img">
+        <img src="blog-thumb1.jpg" alt="AI in Mobile App Development">
+      </div>
+      <div class="blog-content">
+        <span class="date">March 6, 2026</span>
+        <h3>AI in Mobile App Development: Tools That Save Time and Money</h3>
+        <p>AI is converting the way businesses accelerate and launch apps. By using AI Tools for mobile app development...</p>
+        <a href="#" class="details-link">Get more details →</a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-img">
+        <img src="blog-thumb1.jpg" alt="AI in Mobile App Development">
+      </div>
+      <div class="blog-content">
+        <span class="date">March 6, 2026</span>
+        <h3>AI in Mobile App Development: Tools That Save Time and Money</h3>
+        <p>AI is converting the way businesses accelerate and launch apps. By using AI Tools for mobile app development...</p>
+        <a href="#" class="details-link">Get more details →</a>
+      </div>
+    </article>
+    <!-- Repeat for Cards 2 and 3 -->
+  </div>
+</section>
+
+
+<section class="testimonial-section">
+  <h2>What Our Clients Say</h2>
+
+  <div class="testimonial-wrapper">
+    <div class="testimonial-container" id="testimonialSlider">
+
+        <!-- Card 4 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>The team at Sapphire Software Solutions demonstrated exceptional expertise in our cloud migration project.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user4.jpg" alt="User">
+    <div><h4>Sarah Jenkins</h4><p>Canada</p></div>
+  </div>
+</div>
+
+<!-- Card 5 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>They delivered a robust custom CRM that perfectly aligns with our internal operational requirements.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user5.jpg" alt="User">
+    <div><h4>Mark Thompson</h4><p>Australia</p></div>
+  </div>
+</div>
+
+<!-- Card 6 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>Efficient communication and a deep understanding of our business logic made this partnership a huge success.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user6.jpg" alt="User">
+    <div><h4>Elena Rodriguez</h4><p>Spain</p></div>
+  </div>
+</div>
+
+<!-- Card 7 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>Sapphire Software Solutions turned our complex idea into a functional and user-friendly mobile application.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user7.jpg" alt="User">
+    <div><h4>David Chen</h4><p>Singapore</p></div>
+  </div>
+</div>
+<!-- Card 4 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>The team at Sapphire Software Solutions demonstrated exceptional expertise in our cloud migration project.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user4.jpg" alt="User">
+    <div><h4>Sarah Jenkins</h4><p>Canada</p></div>
+  </div>
+</div>
+
+<!-- Card 5 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>They delivered a robust custom CRM that perfectly aligns with our internal operational requirements.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user5.jpg" alt="User">
+    <div><h4>Mark Thompson</h4><p>Australia</p></div>
+  </div>
+</div>
+
+<!-- Card 6 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>Efficient communication and a deep understanding of our business logic made this partnership a huge success.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user6.jpg" alt="User">
+    <div><h4>Elena Rodriguez</h4><p>Spain</p></div>
+  </div>
+</div>
+
+<!-- Card 7 -->
+<div class="testimonial-card">
+  <div class="card-header">
+    <img src="clutch-logo.png" alt="Clutch" class="clutch-logo">
+    <p>Sapphire Software Solutions turned our complex idea into a functional and user-friendly mobile application.</p>
+  </div>
+  <div class="rating-section">
+    <div class="rating-box">
+      <h3>5.0</h3>
+      <span class="stars">★★★★★</span>
+    </div>
+    <div class="metrics">
+      <p>Quality <span>5.0</span></p>
+      <p>Schedule <span>5.0</span></p>
+      <p>Cost <span>5.0</span></p>
+      <p>Willing to Refer <span>5.0</span></p>
+    </div>
+  </div>
+  <div class="user-info">
+    <img src="user7.jpg" alt="User">
+    <div><h4>David Chen</h4><p>Singapore</p></div>
+  </div>
+</div>
+      <!-- PASTE YOUR CARDS HERE (Card 1, 2, 3, 4, 5, 6, 7) -->
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="prevBtn">&larr;</button>
+    <button id="nextBtn">&rarr;</button>
+  </div>
+  <script src="script.js"></script>
+</section>
+
+
+<section class="featured-section">
+  <h2>We Have Been Featured In</h2>
+  <div class="logo-grid">
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+       <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo2.png" alt="Featured Logo"></div>
+    <div class="logo-item"><img src="logo1.png" alt="Featured Logo"></div>
+   
+    <!-- Add all 18 logos here -->
+  </div>
+</section>
+
+
+<section class="cta-project">
+  <h2>Let's Work Together On Your Next Digital Project</h2>
+  <p>Book a meeting with our specialists today to learn more about how Sapphire can help you unlock technology visions and drive your product strategy.</p>
+  <a href="#" class="cta-project-btn">Request A Free Quote</a>
+</section>
+
+
+
 </body>
 </html>
